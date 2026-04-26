@@ -1,0 +1,12 @@
+export 'route.dart';
+export 'ship.dart';
+export 'schedule.dart';
+export 'seat.dart';
+export 'booking.dart';
+export 'user.dart';
+export 'port.dart';
+export 'category.dart';
+export 'schedule_fare.dart';
+export 'search_data.dart';
+export 'ship_route.dart';
+export 'payment_method.dart';
